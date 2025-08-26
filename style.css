@@ -1,0 +1,40 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background: #CD5D5D;
+    width: 1440px;
+    height: 1024px;
+}
+.as{
+    display: flex;
+    justify-content: center;
+}
+.ted{
+    display: flex;
+    justify-content: center;
+    gap: 92px;
+    padding: 40px;
+}
+u{
+    color: blue;
+}
+.n2{
+    background-color: black;
+    display: block;
+    width: 300px; 
+    height: 300px;
+}
+.n1{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 100px;
+    padding: 50px;
+    justify-content: center;
+}
+img{
+    width: 300px;
+    height: 140px;
+}
